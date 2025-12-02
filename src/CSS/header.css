@@ -1,0 +1,30 @@
+.headerstyle {
+    background-color: #498D3B;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.headerlogocontainer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logoimage {
+    font-weight: bold;
+    font-size: 30px;
+}
+.navmenu {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.navlink {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+.navlink:hover {
+   color: #13490a;
+   transition: 0.5s;
+}

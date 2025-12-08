@@ -1,3 +1,5 @@
+import "/src/CSS/sobre.css"
+
 function Pagesobre() {
   return (
     <section id="about" className="sectioncardcontainer">

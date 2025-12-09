@@ -1,10 +1,94 @@
 .aboutparagraph {
-  line-height: 1.6;
-  margin-bottom: 15px; 
+  line-height: 1.8;
+  margin-bottom: 20px;
+  color: #34495e;
+  font-size: 1.05rem;
+  text-align: justify;
+  animation: fadeIn 0.6s ease;
 }
+
+.aboutparagraph:first-of-type {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.aboutparagraph:first-of-type::first-letter {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #27ae60;
+  float: left;
+  line-height: 1;
+  margin-right: 8px;
+  margin-top: 4px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .aboutlist {
-    list-style-type: disc;
-    margin-left: 20px;
-    line-height: 1.8;
-    color: #555;
+  list-style-type: none;
+  margin-left: 0;
+  padding-left: 0;
+  line-height: 2;
+  color: #34495e;
+  margin-bottom: 25px;
+}
+
+.aboutlist li {
+  padding-left: 30px;
+  margin-bottom: 12px;
+  position: relative;
+  transition: all 0.3s ease;
+  font-size: 1.05rem;
+}
+
+.aboutlist li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #27ae60;
+  font-weight: bold;
+  font-size: 1.3rem;
+  transition: transform 0.3s ease;
+}
+
+.aboutlist li:hover {
+  padding-left: 35px;
+  color: #2c3e50;
+}
+
+.aboutlist li:hover::before {
+  transform: scale(1.2);
+}
+
+.abouthighlight {
+  background: linear-gradient(
+    120deg,
+    rgba(39, 174, 96, 0.1) 0%,
+    rgba(39, 174, 96, 0.05) 100%
+  );
+  padding: 25px 30px;
+  border-left: 4px solid #27ae60;
+  border-radius: 8px;
+  margin: 30px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.aboutquote {
+  font-style: italic;
+  color: #7f8c8d;
+  border-left: 4px solid #3498db;
+  padding-left: 20px;
+  margin: 25px 0;
+  font-size: 1.1rem;
+  line-height: 1.7;
 }

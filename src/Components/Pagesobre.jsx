@@ -1,4 +1,4 @@
-import "/src/CSS/sobre.css"
+import "/src/CSS/sobre.css";
 
 function Pagesobre() {
   return (
@@ -10,10 +10,10 @@ function Pagesobre() {
         todos que escolhem nossa loja virtual.
       </p>
       <ul className="aboutlist">
-        <li>Alice - Fundadora e CEO</li>
-        <li>Bruno - Gerente de Marketing</li>
-        <li>Carla - Desenvolvedora Web</li>
-        <li>Daniel - Atendimento ao Cliente</li>
+        <li>Yan o top</li>
+        <li>Luis o top</li>
+        <li>O Herbert o top</li>
+        <li>o Henrique o top</li>
       </ul>
     </section>
   );

@@ -1,35 +1,85 @@
 .headerstyle {
-    background-color: #498D3B;
-    color: white;
-    padding: 15px 30px;
-    display: flex;
-    justify-content: space-between;
+  background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
 }
+
 .headerlogocontainer {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: transform 0.3s ease;
 }
+
+.headerlogocontainer:hover {
+  transform: scale(1.05);
+}
+
 .logoheader {
   max-width: 60px;
   height: auto;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+  transition: transform 0.3s ease;
+}
+
+.logoheader:hover {
+  transform: rotate(-5deg);
 }
 
 .logotext {
-    font-size: 15px;
-    font-weight: bold;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
+
 .navmenu {
-    display: flex;
-    gap: 20px;
-    align-items: center;
+  display: flex;
+  gap: 30px;
+  align-items: center;
 }
+
 .navlink {
-    color: white;
-    text-decoration: none;
-    font-size: 18px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
 }
+
+.navlink::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
 .navlink:hover {
-   color: #13490a;
-   transition: 0.5s;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+.navlink:hover::before {
+  width: 80%;
+}
+
+.navlink:active {
+  transform: translateY(0);
 }

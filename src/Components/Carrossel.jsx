@@ -1,12 +1,8 @@
-import '/src/CSS/carrossel.css'
+import "/src/CSS/carrossel.css";
 function Carrossel() {
   return (
     <div className="carrosselcontainer">
-      <img
-  src="/img/cafecarrossel.avif"
-  alt=""
-      className="carrosselimage"
-      />
+      <img src="/img/futebol.webp" alt="" className="carrosselimage" />
     </div>
   );
 }

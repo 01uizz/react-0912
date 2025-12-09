@@ -1,32 +1,75 @@
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    color: #333;
-    background-color: #f5f5f5;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  color: #2c3e50;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
 }
+
 .cardlistcontainer {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px 0;
 }
+
 .pagecontainer {
-    padding: 30px;
-    max-width: 1200px;
-    margin: 0 auto;
+  padding: 40px 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease;
 }
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .sectiontitlecenter {
-    color: red;
-    text-align: center;
-    font-size: 1.75rem;
-    margin-bottom: 20px;
-    border-bottom: 2px solid #50230C;
-    padding-bottom: 5px;
+  color: #e74c3c;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  border-bottom: 3px solid #27ae60;
+  padding-bottom: 12px;
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  letter-spacing: 0.5px;
 }
-    .sectioncardcontainer {
-    padding: 30px;
-    max-width: 800px;
-    margin: 0 auto;
-    background-color: white;
-    border-radius: 10px;
-    }
+
+.sectiontitlecenter::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #27ae60 0%, #229954 100%);
+  border-radius: 2px;
+}
+
+.sectioncardcontainer {
+  padding: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(39, 174, 96, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sectioncardcontainer:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}

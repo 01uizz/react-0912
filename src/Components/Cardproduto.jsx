@@ -8,7 +8,7 @@ function Cardproduto() {
         alt=""
       />
       <h3 className="cardtitle">Produtos Selecionados</h3>
-      <span className="cardprice">R$ 199,90</span>
+      <span className="cardprice">R$ 39,99</span>
       <button className="cardbutton">Comprar</button>
     </div>
   );

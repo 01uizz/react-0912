@@ -3,8 +3,13 @@ function Header() {
   return (
     <header className="headerstyle">
       <div className="headerlogocontainer">
-        <span className="logoimage">Logotipo</span>
-        <span className="logotext">Loja Virtual</span>
+        <img
+  src="/img/coffee.webp"
+  alt=""
+  className="logoheader"
+/>
+
+        <span className="logotext">Coffee Delivery</span>
       </div>
       <nav className="navmenu">
         <a href="#inicio" className="navlink">

@@ -2,7 +2,7 @@ import "/src/CSS/sobre.css"
 
 function Pagesobre() {
   return (
-    <section id="about" className="sectioncardcontainer">
+    <section id="sobre" className="sectioncardcontainer">
       <h2 className="sectiontitlecenter">Nossa equipe</h2>
       <p className="aboutparagraph">
         Somos uma equipe dedicada a oferecer os melhores produtos e serviços aos

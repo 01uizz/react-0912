@@ -10,9 +10,14 @@
     align-items: center;
     gap: 10px;
 }
-.logoimage {
+.logoheader {
+  max-width: 60px;
+  height: auto;
+}
+
+.logotext {
+    font-size: 15px;
     font-weight: bold;
-    font-size: 30px;
 }
 .navmenu {
     display: flex;

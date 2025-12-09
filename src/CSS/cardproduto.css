@@ -1,8 +1,9 @@
 .cardproduct {
     background-color: rgb(255, 255, 255);
+    padding: 10px;
     border: 1px solid #ddd;
     border-radius: 8px;
-    width: 300px;
+    width: 200px;
     text-align: center;
     margin: 10px;
 }
@@ -15,15 +16,14 @@
 }
 
 .cardtitle {
-    color: green;
+    color: #50230C;
     margin: 5px 0;
     font-size: 16px;
 }
-.cardproce{
+.cardprice{
     font-weight: bold;
-    color: red;
+    color: rgb(207, 29, 29);
     font-size: 18px;
-
 }
 .cardbutton {
    background-color: green;
@@ -34,4 +34,5 @@ border-radius: 5px;
 cursor: pointer;
 margin-top: 8px;
 font-size: 13px;
+width: 100%;
 }
